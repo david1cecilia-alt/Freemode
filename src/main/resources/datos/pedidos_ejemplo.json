@@ -1,0 +1,1004 @@
+[
+  {
+    "numero": 1,
+    "lineas": [
+      {
+        "plato": "Hamburguesa clásica",
+        "cantidad": 2,
+        "precioUnitario": 8.5
+      },
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 1,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Nuggets",
+        "cantidad": 1,
+        "precioUnitario": 5.5
+      }
+    ],
+    "horaEntrada": "2026-12-12T13:09",
+    "horaListo": "2026-12-12T13:25",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 2,
+    "lineas": [
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 1,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 2,
+        "precioUnitario": 3.0
+      }
+    ],
+    "horaEntrada": "2026-12-12T13:12",
+    "horaListo": "2026-12-12T13:28",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 3,
+    "lineas": [
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 2,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Hamburguesa clásica",
+        "cantidad": 2,
+        "precioUnitario": 8.5
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 1,
+        "precioUnitario": 2.2
+      }
+    ],
+    "horaEntrada": "2026-12-12T13:14",
+    "horaListo": "2026-12-12T13:30",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 4,
+    "lineas": [
+      {
+        "plato": "Hamburguesa clásica",
+        "cantidad": 1,
+        "precioUnitario": 8.5
+      },
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 2,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 2,
+        "precioUnitario": 3.5
+      }
+    ],
+    "horaEntrada": "2026-12-12T13:18",
+    "horaListo": "2026-12-12T13:29",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 5,
+    "lineas": [
+      {
+        "plato": "Ensalada César",
+        "cantidad": 1,
+        "precioUnitario": 7.5
+      },
+      {
+        "plato": "Nuggets",
+        "cantidad": 1,
+        "precioUnitario": 5.5
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 1,
+        "precioUnitario": 3.0
+      }
+    ],
+    "horaEntrada": "2026-12-12T13:22",
+    "horaListo": "2026-12-12T13:40",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 6,
+    "lineas": [
+      {
+        "plato": "Ensalada César",
+        "cantidad": 1,
+        "precioUnitario": 7.5
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 1,
+        "precioUnitario": 2.2
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 1,
+        "precioUnitario": 3.5
+      }
+    ],
+    "horaEntrada": "2026-12-12T13:24",
+    "horaListo": "2026-12-12T13:40",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 7,
+    "lineas": [
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 1,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 2,
+        "precioUnitario": 3.5
+      }
+    ],
+    "horaEntrada": "2026-12-12T13:38",
+    "horaListo": "2026-12-12T13:43",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 8,
+    "lineas": [
+      {
+        "plato": "Hamburguesa clásica",
+        "cantidad": 2,
+        "precioUnitario": 8.5
+      },
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 1,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 2,
+        "precioUnitario": 2.2
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 2,
+        "precioUnitario": 3.5
+      }
+    ],
+    "horaEntrada": "2026-12-12T13:54",
+    "horaListo": "2026-12-12T14:00",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 9,
+    "lineas": [
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 1,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 2,
+        "precioUnitario": 3.0
+      }
+    ],
+    "horaEntrada": "2026-12-12T14:22",
+    "horaListo": "2026-12-12T14:44",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 10,
+    "lineas": [
+      {
+        "plato": "Ensalada César",
+        "cantidad": 2,
+        "precioUnitario": 7.5
+      },
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 1,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 2,
+        "precioUnitario": 3.0
+      },
+      {
+        "plato": "Nuggets",
+        "cantidad": 1,
+        "precioUnitario": 5.5
+      }
+    ],
+    "horaEntrada": "2026-12-12T14:33",
+    "horaListo": "2026-12-12T14:51",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 11,
+    "lineas": [
+      {
+        "plato": "Ensalada César",
+        "cantidad": 1,
+        "precioUnitario": 7.5
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 1,
+        "precioUnitario": 2.2
+      }
+    ],
+    "horaEntrada": "2026-12-12T14:41",
+    "horaListo": "2026-12-12T15:06",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 12,
+    "lineas": [
+      {
+        "plato": "Ensalada César",
+        "cantidad": 1,
+        "precioUnitario": 7.5
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 2,
+        "precioUnitario": 3.0
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 2,
+        "precioUnitario": 3.5
+      }
+    ],
+    "horaEntrada": "2026-12-12T15:09",
+    "horaListo": "2026-12-12T15:25",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 13,
+    "lineas": [
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 1,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 2,
+        "precioUnitario": 3.5
+      },
+      {
+        "plato": "Nuggets",
+        "cantidad": 1,
+        "precioUnitario": 5.5
+      }
+    ],
+    "horaEntrada": "2026-12-12T15:17",
+    "horaListo": "2026-12-12T15:24",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 14,
+    "lineas": [
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 1,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Nuggets",
+        "cantidad": 1,
+        "precioUnitario": 5.5
+      }
+    ],
+    "horaEntrada": "2026-12-12T20:15",
+    "horaListo": "2026-12-12T20:29",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 15,
+    "lineas": [
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 1,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Ensalada César",
+        "cantidad": 1,
+        "precioUnitario": 7.5
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 2,
+        "precioUnitario": 3.5
+      }
+    ],
+    "horaEntrada": "2026-12-12T20:17",
+    "horaListo": "2026-12-12T20:35",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 16,
+    "lineas": [
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 2,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Hamburguesa clásica",
+        "cantidad": 2,
+        "precioUnitario": 8.5
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 2,
+        "precioUnitario": 3.5
+      }
+    ],
+    "horaEntrada": "2026-12-12T20:23",
+    "horaListo": "2026-12-12T20:35",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 17,
+    "lineas": [
+      {
+        "plato": "Ensalada César",
+        "cantidad": 1,
+        "precioUnitario": 7.5
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 1,
+        "precioUnitario": 3.5
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 1,
+        "precioUnitario": 3.0
+      }
+    ],
+    "horaEntrada": "2026-12-12T20:31",
+    "horaListo": "2026-12-12T20:39",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 18,
+    "lineas": [
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 1,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 1,
+        "precioUnitario": 3.0
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 1,
+        "precioUnitario": 3.5
+      }
+    ],
+    "horaEntrada": "2026-12-12T20:57",
+    "horaListo": "2026-12-12T21:13",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 19,
+    "lineas": [
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 2,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 1,
+        "precioUnitario": 3.0
+      }
+    ],
+    "horaEntrada": "2026-12-12T21:01",
+    "horaListo": "2026-12-12T21:19",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 20,
+    "lineas": [
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 2,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 2,
+        "precioUnitario": 2.2
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 2,
+        "precioUnitario": 3.5
+      }
+    ],
+    "horaEntrada": "2026-12-12T21:47",
+    "horaListo": "2026-12-12T21:53",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 21,
+    "lineas": [
+      {
+        "plato": "Ensalada César",
+        "cantidad": 1,
+        "precioUnitario": 7.5
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 1,
+        "precioUnitario": 3.5
+      },
+      {
+        "plato": "Nuggets",
+        "cantidad": 1,
+        "precioUnitario": 5.5
+      }
+    ],
+    "horaEntrada": "2026-12-12T21:48",
+    "horaListo": "2026-12-12T21:54",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 22,
+    "lineas": [
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 1,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Ensalada César",
+        "cantidad": 1,
+        "precioUnitario": 7.5
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 1,
+        "precioUnitario": 3.0
+      }
+    ],
+    "horaEntrada": "2026-12-12T21:51",
+    "horaListo": "2026-12-12T22:07",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 23,
+    "lineas": [
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 2,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 1,
+        "precioUnitario": 2.2
+      }
+    ],
+    "horaEntrada": "2026-12-12T22:21",
+    "horaListo": "2026-12-12T22:46",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 24,
+    "lineas": [
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 1,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Nuggets",
+        "cantidad": 2,
+        "precioUnitario": 5.5
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 1,
+        "precioUnitario": 2.2
+      }
+    ],
+    "horaEntrada": "2026-12-12T22:24",
+    "horaListo": null,
+    "estado": "PENDIENTE"
+  },
+  {
+    "numero": 1,
+    "lineas": [
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 1,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 1,
+        "precioUnitario": 2.2
+      }
+    ],
+    "horaEntrada": "2026-12-13T13:07",
+    "horaListo": "2026-12-13T13:21",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 2,
+    "lineas": [
+      {
+        "plato": "Hamburguesa clásica",
+        "cantidad": 2,
+        "precioUnitario": 8.5
+      },
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 1,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 2,
+        "precioUnitario": 3.0
+      }
+    ],
+    "horaEntrada": "2026-12-13T13:07",
+    "horaListo": "2026-12-13T13:32",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 3,
+    "lineas": [
+      {
+        "plato": "Ensalada César",
+        "cantidad": 1,
+        "precioUnitario": 7.5
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 2,
+        "precioUnitario": 2.2
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 2,
+        "precioUnitario": 3.0
+      }
+    ],
+    "horaEntrada": "2026-12-13T13:49",
+    "horaListo": "2026-12-13T14:01",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 4,
+    "lineas": [
+      {
+        "plato": "Hamburguesa clásica",
+        "cantidad": 1,
+        "precioUnitario": 8.5
+      },
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 1,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 1,
+        "precioUnitario": 3.0
+      }
+    ],
+    "horaEntrada": "2026-12-13T13:51",
+    "horaListo": "2026-12-13T14:09",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 5,
+    "lineas": [
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 2,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 1,
+        "precioUnitario": 2.2
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 1,
+        "precioUnitario": 3.0
+      }
+    ],
+    "horaEntrada": "2026-12-13T13:58",
+    "horaListo": "2026-12-13T14:03",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 6,
+    "lineas": [
+      {
+        "plato": "Hamburguesa clásica",
+        "cantidad": 2,
+        "precioUnitario": 8.5
+      },
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 1,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Nuggets",
+        "cantidad": 1,
+        "precioUnitario": 5.5
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 2,
+        "precioUnitario": 3.0
+      }
+    ],
+    "horaEntrada": "2026-12-13T14:01",
+    "horaListo": "2026-12-13T14:09",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 7,
+    "lineas": [
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 2,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 2,
+        "precioUnitario": 2.2
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 1,
+        "precioUnitario": 3.5
+      }
+    ],
+    "horaEntrada": "2026-12-13T14:11",
+    "horaListo": "2026-12-13T14:16",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 8,
+    "lineas": [
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 2,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 2,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Nuggets",
+        "cantidad": 1,
+        "precioUnitario": 5.5
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 1,
+        "precioUnitario": 2.2
+      }
+    ],
+    "horaEntrada": "2026-12-13T14:31",
+    "horaListo": "2026-12-13T14:45",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 9,
+    "lineas": [
+      {
+        "plato": "Hamburguesa clásica",
+        "cantidad": 1,
+        "precioUnitario": 8.5
+      },
+      {
+        "plato": "Nuggets",
+        "cantidad": 2,
+        "precioUnitario": 5.5
+      }
+    ],
+    "horaEntrada": "2026-12-13T14:42",
+    "horaListo": "2026-12-13T15:00",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 10,
+    "lineas": [
+      {
+        "plato": "Hamburguesa clásica",
+        "cantidad": 1,
+        "precioUnitario": 8.5
+      },
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 1,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 1,
+        "precioUnitario": 3.0
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 1,
+        "precioUnitario": 2.2
+      }
+    ],
+    "horaEntrada": "2026-12-13T15:06",
+    "horaListo": "2026-12-13T15:14",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 11,
+    "lineas": [
+      {
+        "plato": "Hamburguesa clásica",
+        "cantidad": 1,
+        "precioUnitario": 8.5
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 2,
+        "precioUnitario": 3.0
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 2,
+        "precioUnitario": 3.5
+      }
+    ],
+    "horaEntrada": "2026-12-13T15:12",
+    "horaListo": "2026-12-13T15:30",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 12,
+    "lineas": [
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 1,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 1,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Nuggets",
+        "cantidad": 2,
+        "precioUnitario": 5.5
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 1,
+        "precioUnitario": 2.2
+      }
+    ],
+    "horaEntrada": "2026-12-13T20:20",
+    "horaListo": "2026-12-13T20:34",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 13,
+    "lineas": [
+      {
+        "plato": "Ensalada César",
+        "cantidad": 1,
+        "precioUnitario": 7.5
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 1,
+        "precioUnitario": 3.5
+      },
+      {
+        "plato": "Nuggets",
+        "cantidad": 1,
+        "precioUnitario": 5.5
+      }
+    ],
+    "horaEntrada": "2026-12-13T20:49",
+    "horaListo": "2026-12-13T21:01",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 14,
+    "lineas": [
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 2,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 2,
+        "precioUnitario": 3.0
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 1,
+        "precioUnitario": 3.5
+      }
+    ],
+    "horaEntrada": "2026-12-13T20:56",
+    "horaListo": "2026-12-13T21:05",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 15,
+    "lineas": [
+      {
+        "plato": "Ensalada César",
+        "cantidad": 1,
+        "precioUnitario": 7.5
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 2,
+        "precioUnitario": 3.5
+      }
+    ],
+    "horaEntrada": "2026-12-13T21:06",
+    "horaListo": "2026-12-13T21:13",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 16,
+    "lineas": [
+      {
+        "plato": "Hamburguesa con queso",
+        "cantidad": 2,
+        "precioUnitario": 9.5
+      },
+      {
+        "plato": "Hamburguesa clásica",
+        "cantidad": 1,
+        "precioUnitario": 8.5
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 1,
+        "precioUnitario": 2.2
+      },
+      {
+        "plato": "Nuggets",
+        "cantidad": 2,
+        "precioUnitario": 5.5
+      }
+    ],
+    "horaEntrada": "2026-12-13T21:28",
+    "horaListo": "2026-12-13T21:39",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 17,
+    "lineas": [
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 1,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 1,
+        "precioUnitario": 3.5
+      },
+      {
+        "plato": "Nuggets",
+        "cantidad": 2,
+        "precioUnitario": 5.5
+      }
+    ],
+    "horaEntrada": "2026-12-13T21:29",
+    "horaListo": "2026-12-13T21:40",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 18,
+    "lineas": [
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 1,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Ensalada César",
+        "cantidad": 1,
+        "precioUnitario": 7.5
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 1,
+        "precioUnitario": 3.0
+      }
+    ],
+    "horaEntrada": "2026-12-13T21:33",
+    "horaListo": "2026-12-13T21:42",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 19,
+    "lineas": [
+      {
+        "plato": "Hamburguesa clásica",
+        "cantidad": 1,
+        "precioUnitario": 8.5
+      },
+      {
+        "plato": "Nuggets",
+        "cantidad": 2,
+        "precioUnitario": 5.5
+      },
+      {
+        "plato": "Helado",
+        "cantidad": 2,
+        "precioUnitario": 3.5
+      }
+    ],
+    "horaEntrada": "2026-12-13T21:54",
+    "horaListo": "2026-12-13T22:01",
+    "estado": "LISTO"
+  },
+  {
+    "numero": 20,
+    "lineas": [
+      {
+        "plato": "Ensalada César",
+        "cantidad": 1,
+        "precioUnitario": 7.5
+      },
+      {
+        "plato": "Pollo crujiente",
+        "cantidad": 1,
+        "precioUnitario": 8.9
+      },
+      {
+        "plato": "Patatas fritas",
+        "cantidad": 1,
+        "precioUnitario": 3.0
+      },
+      {
+        "plato": "Refresco",
+        "cantidad": 2,
+        "precioUnitario": 2.2
+      }
+    ],
+    "horaEntrada": "2026-12-13T22:00",
+    "horaListo": "2026-12-13T22:06",
+    "estado": "LISTO"
+  }
+]

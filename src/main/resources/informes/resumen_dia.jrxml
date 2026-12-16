@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports"
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd"
+              name="resumen_dia" pageWidth="595" pageHeight="842" columnWidth="535"
+              leftMargin="30" rightMargin="30" topMargin="30" bottomMargin="30" whenNoDataType="NoDataSection" isSummaryWithPageHeaderAndFooter="true">
+
+    <!-- Estilos -->
+    <style name="Base" isDefault="true" fontName="SansSerif" fontSize="10" forecolor="#1F2937"/>
+    <style name="Cabecera" fontSize="10" isBold="true" forecolor="#FFFFFF" backcolor="#1F3A5F" mode="Opaque"/>
+    <!-- Mismos colores que la pantalla de cocina: verde < 10 min, naranja 10-19, rojo >= 20 -->
+    <style name="Espera" hTextAlign="Right">
+        <conditionalStyle>
+            <conditionExpression><![CDATA[$F{minutosEspera} >= 20]]></conditionExpression>
+            <style forecolor="#B91C1C" isBold="true"/>
+        </conditionalStyle>
+        <conditionalStyle>
+            <conditionExpression><![CDATA[$F{minutosEspera} >= 10]]></conditionExpression>
+            <style forecolor="#C2410C"/>
+        </conditionalStyle>
+        <conditionalStyle>
+            <conditionExpression><![CDATA[$F{minutosEspera} < 10]]></conditionExpression>
+            <style forecolor="#15803D"/>
+        </conditionalStyle>
+    </style>
+
+    <!-- Parámetros: valores que manda la aplicación -->
+    <parameter name="FECHA_TEXTO" class="java.lang.String"/>
+    <parameter name="PLATO_MAS_VENDIDO" class="java.lang.String"/>
+    <parameter name="PEDIDOS_SIN_TERMINAR" class="java.lang.Integer"/>
+
+    <!-- Campos: uno por getter de FilaInforme -->
+    <field name="numero" class="java.lang.Integer"/>
+    <field name="hora" class="java.lang.String"/>
+    <field name="franja" class="java.lang.String"/>
+    <field name="platos" class="java.lang.String"/>
+    <field name="minutosEspera" class="java.lang.Integer"/>
+    <field name="importe" class="java.lang.Double"/>
+
+    <!-- Totales generales -->
+    <variable name="TOTAL_PEDIDOS" class="java.lang.Integer" calculation="Count">
+        <variableExpression><![CDATA[$F{numero}]]></variableExpression>
+    </variable>
+    <variable name="FACTURACION" class="java.lang.Double" calculation="Sum">
+        <variableExpression><![CDATA[$F{importe}]]></variableExpression>
+    </variable>
+    <variable name="ESPERA_MEDIA" class="java.lang.Double" calculation="Average">
+        <variableExpression><![CDATA[$F{minutosEspera}.doubleValue()]]></variableExpression>
+    </variable>
+    <variable name="ESPERA_MAXIMA" class="java.lang.Integer" calculation="Highest">
+        <variableExpression><![CDATA[$F{minutosEspera}]]></variableExpression>
+    </variable>
+
+    <!-- Subtotales por franja (se reinician al cambiar de grupo) -->
+    <variable name="FRANJA_PEDIDOS" class="java.lang.Integer" resetType="Group" resetGroup="Franja" calculation="Count">
+        <variableExpression><![CDATA[$F{numero}]]></variableExpression>
+    </variable>
+    <variable name="FRANJA_IMPORTE" class="java.lang.Double" resetType="Group" resetGroup="Franja" calculation="Sum">
+        <variableExpression><![CDATA[$F{importe}]]></variableExpression>
+    </variable>
+    <variable name="FRANJA_ESPERA" class="java.lang.Double" resetType="Group" resetGroup="Franja" calculation="Average">
+        <variableExpression><![CDATA[$F{minutosEspera}.doubleValue()]]></variableExpression>
+    </variable>
+
+    <!-- Grupo: Comida / Cena -->
+    <group name="Franja">
+        <groupExpression><![CDATA[$F{franja}]]></groupExpression>
+        <groupHeader>
+            <band height="24">
+                <textField>
+                    <reportElement x="0" y="5" width="535" height="18" forecolor="#1F3A5F"/>
+                    <textElement><font size="12" isBold="true"/></textElement>
+                    <textFieldExpression><![CDATA["Servicio de " + $F{franja}.toLowerCase()]]></textFieldExpression>
+                </textField>
+            </band>
+        </groupHeader>
+        <groupFooter>
+            <band height="26">
+                <line>
+                    <reportElement x="0" y="2" width="535" height="1" forecolor="#9CA3AF"/>
+                </line>
+                <textField>
+                    <reportElement x="0" y="5" width="300" height="16"/>
+                    <textElement><font isItalic="true"/></textElement>
+                    <textFieldExpression><![CDATA["Subtotal " + $F{franja}.toLowerCase() + ": " + $V{FRANJA_PEDIDOS} + " pedidos"]]></textFieldExpression>
+                </textField>
+                <textField>
+                    <reportElement x="355" y="5" width="70" height="16"/>
+                    <textElement textAlignment="Right"><font isItalic="true"/></textElement>
+                    <textFieldExpression><![CDATA[String.format(java.util.Locale.forLanguageTag("es-ES"), "%.1f min", $V{FRANJA_ESPERA})]]></textFieldExpression>
+                </textField>
+                <textField pattern="#,##0.00 €">
+                    <reportElement x="425" y="5" width="110" height="16"/>
+                    <textElement textAlignment="Right"><font isBold="true"/></textElement>
+                    <textFieldExpression><![CDATA[$V{FRANJA_IMPORTE}]]></textFieldExpression>
+                </textField>
+            </band>
+        </groupFooter>
+    </group>
+
+    <!-- TITLE: solo al principio -->
+    <title>
+        <band height="70">
+            <staticText>
+                <reportElement x="0" y="0" width="535" height="30" forecolor="#1F3A5F"/>
+                <textElement><font size="22" isBold="true"/></textElement>
+                <text><![CDATA[Freemode · Resumen del día]]></text>
+            </staticText>
+            <textField>
+                <reportElement x="0" y="32" width="535" height="18"/>
+                <textElement><font size="12"/></textElement>
+                <textFieldExpression><![CDATA[$P{FECHA_TEXTO}]]></textFieldExpression>
+            </textField>
+            <line>
+                <reportElement x="0" y="58" width="535" height="2" forecolor="#E07A2F"/>
+                <graphicElement><pen lineWidth="2.0"/></graphicElement>
+            </line>
+        </band>
+    </title>
+
+    <!-- PAGE HEADER: se repite en cada página -->
+    <pageHeader>
+        <band height="18">
+            <staticText>
+                <reportElement x="0" y="0" width="535" height="14" forecolor="#6B7280"/>
+                <textElement textAlignment="Right"><font size="8"/></textElement>
+                <text><![CDATA[Pedidos terminados · ordenados por hora de entrada]]></text>
+            </staticText>
+        </band>
+    </pageHeader>
+
+    <!-- COLUMN HEADER -->
+    <columnHeader>
+        <band height="20">
+            <staticText>
+                <reportElement style="Cabecera" x="0" y="0" width="40" height="20"/>
+                <box leftPadding="4"/>
+                <textElement verticalAlignment="Middle"/>
+                <text><![CDATA[Nº]]></text>
+            </staticText>
+            <staticText>
+                <reportElement style="Cabecera" x="40" y="0" width="50" height="20"/>
+                <textElement verticalAlignment="Middle"/>
+                <text><![CDATA[Hora]]></text>
+            </staticText>
+            <staticText>
+                <reportElement style="Cabecera" x="90" y="0" width="265" height="20"/>
+                <textElement verticalAlignment="Middle"/>
+                <text><![CDATA[Platos]]></text>
+            </staticText>
+            <staticText>
+                <reportElement style="Cabecera" x="355" y="0" width="70" height="20"/>
+                <textElement textAlignment="Right" verticalAlignment="Middle"/>
+                <text><![CDATA[Espera]]></text>
+            </staticText>
+            <staticText>
+                <reportElement style="Cabecera" x="425" y="0" width="110" height="20"/>
+                <box rightPadding="4"/>
+                <textElement textAlignment="Right" verticalAlignment="Middle"/>
+                <text><![CDATA[Importe]]></text>
+            </staticText>
+        </band>
+    </columnHeader>
+
+    <!-- DETAIL: una fila por pedido -->
+    <detail>
+        <band height="16">
+            <frame>
+                <reportElement x="0" y="0" width="535" height="16" backcolor="#F3F4F6" mode="Opaque" stretchType="ContainerHeight">
+                    <printWhenExpression><![CDATA[$V{REPORT_COUNT} % 2 == 0]]></printWhenExpression>
+                </reportElement>
+            </frame>
+            <textField>
+                <reportElement x="0" y="1" width="40" height="14"/>
+                <box leftPadding="4"/>
+                <textFieldExpression><![CDATA[$F{numero}]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement x="40" y="1" width="50" height="14"/>
+                <textFieldExpression><![CDATA[$F{hora}]]></textFieldExpression>
+            </textField>
+            <textField textAdjust="StretchHeight">
+                <reportElement x="90" y="1" width="265" height="14"/>
+                <textFieldExpression><![CDATA[$F{platos}]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement style="Espera" x="355" y="1" width="70" height="14"/>
+                <textFieldExpression><![CDATA[$F{minutosEspera} + " min"]]></textFieldExpression>
+            </textField>
+            <textField pattern="#,##0.00 €">
+                <reportElement x="425" y="1" width="110" height="14"/>
+                <box rightPadding="4"/>
+                <textElement textAlignment="Right"/>
+                <textFieldExpression><![CDATA[$F{importe}]]></textFieldExpression>
+            </textField>
+        </band>
+    </detail>
+
+    <!-- PAGE FOOTER -->
+    <pageFooter>
+        <band height="20">
+            <textField pattern="dd/MM/yyyy HH:mm">
+                <reportElement x="0" y="4" width="300" height="14" forecolor="#6B7280"/>
+                <textElement><font size="8"/></textElement>
+                <textFieldExpression><![CDATA["Generado por Freemode el " + new java.text.SimpleDateFormat("dd/MM/yyyy HH:mm").format(new java.util.Date())]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement x="335" y="4" width="170" height="14" forecolor="#6B7280"/>
+                <textElement textAlignment="Right"><font size="8"/></textElement>
+                <textFieldExpression><![CDATA["Página " + $V{PAGE_NUMBER} + " de"]]></textFieldExpression>
+            </textField>
+            <textField evaluationTime="Report">
+                <reportElement x="505" y="4" width="30" height="14" forecolor="#6B7280"/>
+                <textElement><font size="8"/></textElement>
+                <textFieldExpression><![CDATA[" " + $V{PAGE_NUMBER}]]></textFieldExpression>
+            </textField>
+        </band>
+    </pageFooter>
+
+    <!-- SUMMARY: totales del día, una sola vez al final -->
+    <summary>
+        <band height="118">
+            <staticText>
+                <reportElement x="0" y="4" width="535" height="18" forecolor="#1F3A5F"/>
+                <textElement><font size="13" isBold="true"/></textElement>
+                <text><![CDATA[Totales del día]]></text>
+            </staticText>
+            <frame>
+                <reportElement x="0" y="24" width="535" height="80" backcolor="#EEF2F7" mode="Opaque"/>
+                <box padding="5"/>
+                <staticText><reportElement x="0" y="0" width="200" height="14"/><text><![CDATA[Pedidos servidos]]></text></staticText>
+                <textField><reportElement x="200" y="0" width="300" height="14"/><textElement><font isBold="true"/></textElement>
+                    <textFieldExpression><![CDATA[$V{TOTAL_PEDIDOS}]]></textFieldExpression></textField>
+                <staticText><reportElement x="0" y="14" width="200" height="14"/><text><![CDATA[Facturación]]></text></staticText>
+                <textField pattern="#,##0.00 €"><reportElement x="200" y="14" width="300" height="14"/><textElement><font isBold="true"/></textElement>
+                    <textFieldExpression><![CDATA[$V{FACTURACION}]]></textFieldExpression></textField>
+                <staticText><reportElement x="0" y="28" width="200" height="14"/><text><![CDATA[Espera media]]></text></staticText>
+                <textField><reportElement x="200" y="28" width="300" height="14"/><textElement><font isBold="true"/></textElement>
+                    <textFieldExpression><![CDATA[$V{ESPERA_MEDIA} == null ? "-" : String.format(java.util.Locale.forLanguageTag("es-ES"), "%.1f min", $V{ESPERA_MEDIA})]]></textFieldExpression></textField>
+                <staticText><reportElement x="0" y="42" width="200" height="14"/><text><![CDATA[Espera máxima]]></text></staticText>
+                <textField><reportElement x="200" y="42" width="300" height="14"/><textElement><font isBold="true"/></textElement>
+                    <textFieldExpression><![CDATA[$V{ESPERA_MAXIMA} == null ? "-" : $V{ESPERA_MAXIMA} + " min"]]></textFieldExpression></textField>
+                <staticText><reportElement x="0" y="56" width="200" height="14"/><text><![CDATA[Plato más vendido]]></text></staticText>
+                <textField><reportElement x="200" y="56" width="300" height="14"/><textElement><font isBold="true"/></textElement>
+                    <textFieldExpression><![CDATA[$P{PLATO_MAS_VENDIDO}]]></textFieldExpression></textField>
+            </frame>
+            <textField>
+                <reportElement x="0" y="106" width="535" height="12" forecolor="#6B7280">
+                    <printWhenExpression><![CDATA[$P{PEDIDOS_SIN_TERMINAR} != null && $P{PEDIDOS_SIN_TERMINAR} > 0]]></printWhenExpression>
+                </reportElement>
+                <textElement><font size="8" isItalic="true"/></textElement>
+                <textFieldExpression><![CDATA["Nota: " + $P{PEDIDOS_SIN_TERMINAR} + " pedido(s) de este día no se marcaron como listos y no se incluyen."]]></textFieldExpression>
+            </textField>
+        </band>
+    </summary>
+
+    <!-- Si no hay pedidos ese día -->
+    <noData>
+        <band height="60">
+            <textField>
+                <reportElement x="0" y="0" width="535" height="40"/>
+                <textElement><font size="12"/></textElement>
+                <textFieldExpression><![CDATA["No hay pedidos terminados el " + $P{FECHA_TEXTO} + "."]]></textFieldExpression>
+            </textField>
+        </band>
+    </noData>
+</jasperReport>
