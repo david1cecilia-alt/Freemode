@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.freemode</groupId>
-    <artifactId>freemode-informe</artifactId>
-    <version>0.2.0</version>
+    <artifactId>freemode</artifactId>
+    <version>0.1.0</version>
 
     <properties>
         <maven.compiler.release>21</maven.compiler.release>
@@ -48,6 +48,14 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.2.5</version>
+            </plugin>
+            <plugin>
+                <groupId>org.openjfx</groupId>
+                <artifactId>javafx-maven-plugin</artifactId>
+                <version>0.0.8</version>
+                <configuration>
+                    <mainClass>com.freemode.app.Lanzador</mainClass>
+                </configuration>
             </plugin>
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
